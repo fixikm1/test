@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="ea1f3ece-c8a5-467a-a5b9-e9347247a34a" name="Changes" comment="" />
+    <list default="true" id="ea1f3ece-c8a5-467a-a5b9-e9347247a34a" name="Changes" comment="hhhhh">
+      <change beforePath="$PROJECT_DIR$/.idea/git.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/git.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,10 +16,69 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0854970177697774" />
+      <entry key="MS500" value="2.2471831732018535" />
+      <entry key="S2" value="4.987557205366708" />
+      <entry key="S5" value="6.515383942356854" />
+      <entry key="S10" value="7.199384980289205" />
+      <entry key="S30" value="7.718828263548268" />
+      <entry key="S60" value="7.857535015140767" />
+      <entry key="M2" value="7.928290547252157" />
+      <entry key="M5" value="7.9712008157155685" />
+      <entry key="M10" value="7.9855810956972295" />
+      <entry key="M15" value="7.990383099720044" />
+      <entry key="M30" value="7.995189399697275" />
+      <entry key="H1" value="7.997594162034573" />
+      <entry key="H2" value="7.9987969465295805" />
+      <entry key="H4" value="7.999398439638591" />
+      <entry key="D1" value="7.9998997352690955" />
+      <entry key="W1" value="7.999985676352626" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0490725796615357" />
+      <entry key="MS500" value="2.2205245510389346" />
+      <entry key="S2" value="4.964506219019298" />
+      <entry key="S5" value="6.502861255539452" />
+      <entry key="S10" value="7.192420805147952" />
+      <entry key="S30" value="7.716333161201906" />
+      <entry key="S60" value="7.856264553503506" />
+      <entry key="M2" value="7.927649494962498" />
+      <entry key="M5" value="7.970942985454132" />
+      <entry key="M10" value="7.985451944651976" />
+      <entry key="M15" value="7.990296946521664" />
+      <entry key="M30" value="7.99514629682826" />
+      <entry key="H1" value="7.9975726040290365" />
+      <entry key="H2" value="7.99878616588361" />
+      <entry key="H4" value="7.9993930489047465" />
+      <entry key="D1" value="7.999898836756385" />
+      <entry key="W1" value="7.999985547992271" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MrgLB70DKONwigdxgZfpSo1q7m" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -24,7 +89,8 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
+    "node.js.selected.package.tslint": "(autodetect)",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
@@ -44,9 +110,34 @@
       <updated>1796114044206</updated>
       <workItem from="1796114045264" duration="1000" />
     </task>
+    <task id="LOCAL-00001" summary="hhhhh">
+      <option name="closed" value="true" />
+      <created>1796140257496</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796140257496</updated>
+    </task>
+    <task id="LOCAL-00002" summary="hhhhh">
+      <option name="closed" value="true" />
+      <created>1796140362034</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796140362034</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="hhhhh" />
+    <option name="LAST_COMMIT_MESSAGE" value="hhhhh" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/git$main.coverage" NAME="main Coverage Results" MODIFIED="1796136369922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/git$der.coverage" NAME="der Coverage Results" MODIFIED="1796139782395" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv" />
   </component>
 </project>
